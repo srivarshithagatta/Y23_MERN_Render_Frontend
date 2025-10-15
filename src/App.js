@@ -1,3 +1,4 @@
+//backend package.json-->"type": "module",
 import { useEffect, useState } from "react"; 
 function App() { 
 const [message, setMessage] = useState("Loading..."); 
